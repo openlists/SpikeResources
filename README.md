@@ -15,6 +15,7 @@ Note that single-unit datasets are listed in the
 - [Data Management](#data-management)
 - [Spike Sorting](#spike-sorting)
 - [Spike Analyses](#spike-analyses)
+- [Simulations](#simulations)
 
 ## Data Recording
 
@@ -132,13 +133,6 @@ General Tools:
 - [Brainstorm](https://neuroimage.usc.edu/brainstorm/), a general purpose, Matlab toolbox, has tools for processing 
 [ephys data](https://neuroimage.usc.edu/brainstorm/e-phys/Introduction)
 
-### Simulations
-
-The following are tools and utilities for simulating spiking data:
-- [MEArec](https://github.com/alejoe91/MEArec), a Python toolbox for simulating extra-cellular recordings on multi-unit arrays
-- [PyRates](https://github.com/pyrates-neuroscience/PyRates), a Python framework for rate-based neural simulations
-- [Brian2](https://brian2.readthedocs.io/en/stable/), a Python toolbox for simulating spiking neural networks
-
 ### Individual Analyses
 
 The following are dedicated tutorials for single-cell analyses:
@@ -159,3 +153,15 @@ The following are collections of available code from individual labs:
 - [Code repositories](https://github.com/LorenFrankLab) (mostly Python) from the [Frank Lab](https://franklab.ucsf.edu/)
 - [Code repositories](https://github.com/MattNolanLab/) (mostly Python) from the [Nolan Lab](https://nolanlab.mvm.ed.ac.uk/)
     - Includes analysis code for [spatial ephys analysis](https://github.com/MattNolanLab/SpatialEphysAnalysis)
+ 
+## Simulations
+
+The following collects tools and resources relating to simulating single neuron data. 
+
+### General Toolboxes
+
+The following are tools and utilities for simulating spiking data:
+- [MEArec](https://github.com/alejoe91/MEArec), a Python toolbox for simulating extra-cellular recordings on multi-unit arrays
+- [PyRates](https://github.com/pyrates-neuroscience/PyRates), a Python framework for rate-based neural simulations
+- [Brian2](https://brian2.readthedocs.io/en/stable/), a Python toolbox for simulating spiking neural networks
+- [RatInABox](https://github.com/RatInABox-Lab/RatInABox), a Python toolbox for simulating movement and spatial cell types
