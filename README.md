@@ -38,6 +38,14 @@ Data from different recording system are often stored in proprietary file format
 
 This section collects tools and resources related to data management for neural recordings of single- an multi-unit data. 
 
+### Human Single-Neuron Pipeline
+
+The [human single-neuron pipeline](https://hsnpipeline.github.io/)
+is pipeline that covers topics across pre-processing, data management, and data analysis of single-neuron recordings.
+
+The pipeline is described on the [documentation website](https://hsnpipeline.github.io/), with materials all available on
+[Github](https://github.com/HSNPipeline), and described in the following [peer-reviewed article](https://doi.org/10.52294/001c.160356).
+
 ### Neurodata Without Borders
 
 [NWB](https://www.nwb.org/) is a standardized data schema that can be used to store single-unit data.
